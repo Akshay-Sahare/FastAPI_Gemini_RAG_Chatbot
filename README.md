@@ -6,7 +6,7 @@ A full-stack Retrieval-Augmented Generation (RAG) web application decoupling a F
 
 ## 🌐 Live Demo
 
-* **Live Web App (Streamlit):** [https://fastapigeminiragchatbot-wj5wulhhtem9fpkkblsd8z.streamlit.app/](https://fastapigeminiragchatbot-wj5wulhhtem9fpkkblsd8z.streamlit.app/)
+* **Live Web App (Streamlit):** [https://streamlit.app](https://streamlit.app)
 * **Backend API (Render):** [https://onrender.com](https://onrender.com)
 * **Interactive API Docs (Swagger UI):** [https://onrender.com](https://onrender.com)
 
@@ -52,12 +52,6 @@ FastAPI_Gemini_RAG_Chatbot/
    python -m venv venv
    # Windows: venv\Scripts\activate | macOS/Linux: source venv/bin/activate
    pip install -r requirements.txt
-   ```
-2. **Configure API Key:** Create a `.env` file containing `GOOGLE_API_KEY="your_api_key"`.
-3. **Run Servers (2 separate terminals):**
-   * Backend: `uvicorn backend:app --reload`
-   * Frontend: `streamlit run frontend.py`
-
    ```
 2. **Configure API Key:** Create a `.env` file containing `GOOGLE_API_KEY="your_api_key"`.
 3. **Run Servers (2 separate terminals):**

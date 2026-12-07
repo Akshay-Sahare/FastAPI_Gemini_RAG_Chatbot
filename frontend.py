@@ -2,7 +2,9 @@ import streamlit as st
 import requests
 
 # Local FastAPI server URL
-API_URL = "http://127.0.0.1:8000"
+API_URL = "https://fastapi-gemini-rag-chatbot.onrender.com"
+
+
 
 st.set_page_config(page_title="FastAPI + Gemini RAG", page_icon="📄")
 st.title("📄 Chat with Your PDF")

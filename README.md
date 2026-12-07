@@ -6,9 +6,9 @@ A full-stack Retrieval-Augmented Generation (RAG) web application decoupling a F
 
 ## 🌐 Live Demo
 
-* **Live Web App (Streamlit):** [https://streamlit.app](https://streamlit.app)
-* **Backend API (Render):** [https://onrender.com](https://onrender.com)
-* **Interactive API Docs (Swagger UI):** [https://onrender.com](https://onrender.com)
+* **Live Web App (Streamlit):** [[https://streamlit.app](https://streamlit.app)](https://fastapigeminiragchatbot-wj5wulhhtem9fpkkblsd8z.streamlit.app/)
+* **Backend API (Render):**[ [https://onrender.com](https://onrender.com)](https://fastapi-gemini-rag-chatbot.onrender.com/)
+* **Interactive API Docs (Swagger UI):** [[https://onrender.com](https://onrender.com)](https://fastapi-gemini-rag-chatbot.onrender/docs.com/)
 
 ---
 
